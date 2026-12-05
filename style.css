@@ -305,6 +305,36 @@ body {
   background: #0d1424;
 }
 
+.intj-emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 40%, rgba(0, 240, 255, 0.16), #060b14 75%);
+}
+
+.intj-emblem-core {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.intj-icon {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1;
+  filter: drop-shadow(0 0 12px rgba(0, 240, 255, 0.55));
+}
+
+.intj-code {
+  font-family: var(--font-code);
+  font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--neon-cyan);
+}
+
 .radar-sweep {
   position: absolute;
   top: 0;
