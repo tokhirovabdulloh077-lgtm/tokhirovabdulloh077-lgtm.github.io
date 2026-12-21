@@ -15,7 +15,7 @@ const i18n = {
     badge_projects: "YARATILGAN LOYIHALAR",
     archicheck_desc: "Arxitektorlar, restavratorlar va smetachilar uchun noldan qurilgan yirik production SaaS ekotizimi (archicheck.uz). PDF/DXF loyiha chizmalarini ShNK/QMQ normalari bo'yicha AI ekspertiza qiladi va ShaffofQurilish e'tirozlariga rasmiy Word (.docx) javob yozadi. Xataba 3D Studio 11 ta muhandislik bo'limini (m/mm aniq o'lchovlar, Ravoq, Balxi 3D yuza integrali, Gumbaz, Tom, Zinapoya, Qiyshiq Obmer, Poydevor+Podushka, Vassa/Kolonna+Rezba), fotorealistik AI 3D Render (FLUX.2), AutoCAD DXF / Defekt Akt eksporti va @archicheckultrabot ni birlashtiradi.",
     uzkb_desc: "2026-yilgi rasmiy yangi o'zbek lotin alifbosi (Ö, Ğ, Ş, Ç) uchun 100% oflayn, 0.4 ms tezlikdagi ko'p platformali klaviatura ekotizimi (macOS Universal, Windows 64-bit, Android 7–16 APK). Ichida omonim himoyali Avto-Ö/Ğ aniqlash, O(1) SymSpell avto-imlo, 18 semantik guruhli ona tili vergul/tinish belgilari motori, inglizcha IT so'zlar himoyasi va shaxsiy qisqartmalar mavjud.",
-    fikr_bot_desc: "Telegram kanal arxivi va podkast/video bilimlar bazasini o'qib xotirasida saqlovchi shaxsiy AI agent. Qat'iy qadriyatlar filtri, yuqori tanqidiy fikrlash va debat rejimi, har kunlik takrorlanmas iqtibos sharhi hamda mantiqiy Zakovat savollarini birga tahlil qilish tizimi bilan ishlaydi.",
+    fikr_bot_desc: "Hardened AWS Lightsail (512 MB, UFW + SSH + kunlik online SQLite backup) serverida 24/7 ishlovchi, 1,486 hujjatlik Hybrid RAG (Vector + FTS5, 2,726 chunk) va uzoq muddatli xotiraga ega avtonom AI tizim. Har hafta +10% o'sadigan adaptiv ingliz tili mashqi, Gemini Native TTS (48kHz Opus) orqali o'zbekcha-inglizcha fluent golos va 2–3 daqiqalik shaxsiy audio-podkast, Telethon MTProto orqali Telegram kanallar auditi, «Shadow Mirror» (so'z vs amal auditi), «Chief of Staff» ochiq va'dalar radari, «3 Ustoz Kengashi» (30 kunlik qaror jurnali), «Fikr Ovchisi» blog konveyeri, VIP/eslatmalar va production server uchun 24/7 Auto-Heal qorovul tizimini birlashtiradi.",
     noor_os_desc: "macOS tizimi uchun ovozli va kompyuterni mustaqil boshqara oladigan Desktop AI agenti. Vosk lokal uyg'onish modeli («Nur»), o'zbekcha nutq (Edge-TTS), biometrik Speaker ID, Accessibility Tree orqali boshqarish, Vision OCR vizual xotirasi va Sokratik tahlil tizimi bilan jihozlangan.",
     noor_bot_desc: "So'zma-so'z emas, kontekst va ma'no nozikliklarini to'g'ri anglagan holda tez va aniq tarjima qilib beruvchi aqlli Telegram AI tarjimon boti.",
 
@@ -36,7 +36,7 @@ const i18n = {
     badge_projects: "SHIPPED PROJECTS",
     archicheck_desc: "Full-scale production SaaS ecosystem (archicheck.uz, 71K+ LOC) built for architects, heritage restorers, and cost estimators. Performs AI compliance audits of PDF/DXF drawings against ShNK/QMQ norms and drafts official Word (.docx) responses. Includes Xataba 3D Studio with 11 engineering modules (m/mm precision, Arches, 3D Balxi Vault integrals, Domes, Roofs, Stairs, Oblique Surveys, Foundations, Vassa/Columns+Carving), photorealistic AI 3D Renders (FLUX.2), AutoCAD DXF / Defect Act export, and @archicheckultrabot.",
     uzkb_desc: "100% offline, 0.4 ms multi-platform keyboard ecosystem for the official 2026 Uzbek Latin alphabet (Ö, Ğ, Ş, Ç) across macOS Universal (Swift), Windows 64-bit (Win32 C++17), and Android 7–16 (Native Java APK). Features homograph-safe Auto-Ö/Ğ, O(1) SymSpell autocorrect, 18-group semantic Uzbek grammar punctuation, English tech-word protection, and local snippets.",
-    fikr_bot_desc: "Private RAG & Critical Thinking Telegram AI Agent indexing channel archives and podcast/video transcripts into structured vector memory. Built with strict value filtering, logical debate mode, non-repeating daily quote commentaries, and interactive Zakovat-style reasoning challenges.",
+    fikr_bot_desc: "24/7 autonomous AI Chief of Staff & Bilingual Mentor running on a hardened 512 MB AWS Lightsail VPS (UFW + SSH key-only + daily online SQLite backups), powered by a 1,486-document Hybrid RAG (Vector + FTS5, 2,726 chunks) and long-term memory. Combines an Adaptive Weekly English Coach (+10%/week), fluent Uzbek+English Gemini Native TTS (48kHz Opus) voice replies & multi-segment personal audio podcasts, Telethon MTProto channel auditing & confirmed messaging with a hard privacy shield, 'Shadow Mirror' weekly behavioral audit, 'Chief of Staff' open-loops radar, '3-Mentor Boardroom' with 30-day decision check-ins, 'Thought Hunter' blog pipeline, smart reminders/VIP alerts, and a 24/7 self-healing production server watchdog.",
     noor_os_desc: "Autonomous voice and OS-controlling desktop AI agent for macOS (Electron + Python + Swift C-FFI). Features local voice wake ('Noor'), biometric Speaker ID, Accessibility background automation, Vision OCR visual memory, and Socratic analysis.",
     noor_bot_desc: "Context-aware Telegram AI translator bot engineered for nuanced, high-speed natural translation rather than literal word-for-word output.",
 
@@ -111,7 +111,7 @@ const phrasesUz = [
   "INTJ-T • Tizimli Fikrlash va Natija",
   "ArchiCheck & Xataba 3D Studio (71K+ LOC)",
   "UzKlaviatura v6.0 — Mac · Windows · Android",
-  "Fikr Bot — Shaxsiy RAG & Debat Agenti",
+  "Noor AI — 24/7 Chief of Staff & Hybrid RAG",
   "Noor — macOS Desktop AI Agent & Tarjimon Bot"
 ];
 
@@ -119,7 +119,7 @@ const phrasesEn = [
   "INTJ-T • Cold Logic & Systems Architecture",
   "ArchiCheck & Xataba 3D Studio (71K+ LOC)",
   "UzKlaviatura v6.0 — Mac · Windows · Android",
-  "Fikr Bot — Private RAG & Debate Agent",
+  "Noor AI — 24/7 Chief of Staff & Hybrid RAG",
   "Noor — macOS Desktop AI Agent & Translator Bot"
 ];
 
@@ -179,7 +179,7 @@ const terminalResponses = {
   uz: {
     archicheck: "🏛️ ARCHICHECK & XATABA 3D STUDIO (https://archicheck.uz):\n• Holati: Production LIVE (71,000+ qator kod)\n• Arxitektura: FastAPI + Python + Three.js PBR 3D + Gemini Vision + FLUX.2 AI Render\n• AI Ekspertiza: PDF/DXF chizmalarni ShNK/QMQ normalari bo'yicha tekshirish va ShaffofQurilish uchun rasmiy Word (.docx) javob\n• Xataba 3D Studio: 11 ta muhandislik bo'limi (m/mm), AutoCAD DXF, Defekt Akt (.docx), AI 3D Render va @archicheckultrabot.",
     klaviatura: "⌨️ UZKLAVIATURA v6.0 (https://archicheck.uz/klaviatura):\n• 2026 rasmiy o'zbek lotin alifbosi: Ö, Ğ, Ş, Ç\n• 100% oflayn, ~0.4 ms tezlik, 0 AI token\n• Avto-Ö/Ğ (omonim himoyasi), O(1) SymSpell avto-imlo, 18 semantik guruhli ona tili tinish belgilari va inglizcha IT so'zlar himoyasi\n• Platformalar: macOS Universal (Swift), Windows 64-bit (Win32 C++17), Android 7–16 (Native Java APK).",
-    fikr_bot: "♟️ FIKR BOT (Telegram RAG & Critical Thinking Agent):\n• Kanal arxivi + podkast/video bilimlar bazasi (SQLite Vector RAG)\n• Qat'iy qadriyatlar filtri va yuqori tanqidiy fikrlash (debat rejimi)\n• Kunlik takrorlanmas iqtibos sharhi + Zakovat mantiqiy savollari.",
+    fikr_bot: "⚡ NOOR AI — 24/7 CHIEF OF STAFF & HYBRID RAG AGENT:\n• Hardened AWS Lightsail (512 MB, UFW + SSH key-only + daily online SQLite backup)\n• 1,486 hujjatlik Hybrid RAG (Vector + FTS5, 2,726 chunk) + shaxsiy xotira\n• Adaptiv Ingliz Tili Mashqi (har hafta +10% + tushunishga qarab moslashish)\n• Gemini Native TTS (48kHz Opus) — o'zbekcha+inglizcha fluent golos & shaxsiy audio-podkast\n• Telethon MTProto + Hard Privacy Shield: kanallar auditi, /briefing, Shadow Mirror, Chief of Staff ochiq va'dalar radari\n• 3 Ustoz Kengashi (/decide + 30 kunlik sinov), Fikr Ovchisi (/fikr), eslatmalar/VIP va 24/7 Server Auto-Heal Qorovul.",
     noor_agent: "🧠 NOOR — macOS Desktop AI Agent:\n• Electron + Python + Swift C-FFI\n• Vosk lokal ovozli uyg'onish ('Nur'), biometrik Speaker ID\n• Accessibility orqali OS boshqaruvi, Vision OCR xotira va Sokratik tahlil.",
     tarjimon_bot: "🌐 NOOR AI TARJIMON BOT:\n• Telegram platformasida kontekst va ma'no nozikliklarini hisobga olib tezkor tarjima qiluvchi AI bot.",
     intj: "♟️ INTJ-T (Turbulent Architect):\n• Ortiqcha shaxsiy tafsilotlar va balandparvoz gaplarsiz\n• Faqat mantiq, tizimli arxitektura va real ishlaydigan mahsulotlar.",
@@ -188,7 +188,7 @@ const terminalResponses = {
   en: {
     archicheck: "🏛️ ARCHICHECK & XATABA 3D STUDIO (https://archicheck.uz):\n• Status: LIVE in Production (71,000+ LOC)\n• Stack: FastAPI + Python + Three.js PBR 3D + Gemini Vision + FLUX.2 Render\n• AI Compliance: Audits PDF/DXF drawings against ShNK/QMQ norms & generates official Word (.docx) replies\n• Xataba 3D Studio: 11 engineering modules (m/mm), AutoCAD DXF, Defect Act (.docx), AI 3D Render & @archicheckultrabot.",
     klaviatura: "⌨️ UZKLAVIATURA v6.0 (https://archicheck.uz/klaviatura):\n• Official 2026 Uzbek Latin alphabet: Ö, Ğ, Ş, Ç\n• 100% offline, ~0.4 ms latency, zero cloud tokens\n• Homograph-safe Auto-Ö/Ğ, O(1) SymSpell autocorrect, 18-group semantic Uzbek grammar engine & English tech-word protection\n• Targets: macOS Universal (Swift), Windows x64 (Win32 C++17), Android 7–16 (Native Java APK).",
-    fikr_bot: "♟️ FIKR BOT (Telegram RAG & Critical Thinking Agent):\n• Channel archive + podcast/video knowledge base (SQLite Vector RAG)\n• Strict value filter & logical debate mode\n• Daily non-repeating quote commentary + interactive Zakovat logic challenges.",
+    fikr_bot: "⚡ NOOR AI — 24/7 CHIEF OF STAFF & HYBRID RAG AGENT:\n• Hardened AWS Lightsail (512 MB, UFW + SSH key-only + daily online SQLite backups)\n• 1,486-doc Hybrid RAG (Vector + FTS5, 2,726 chunks) + long-term memory\n• Adaptive Weekly English Coach (+10%/week + live comprehension adaptation)\n• Gemini Native TTS (48kHz Opus) — fluent Uzbek+English voice & personalized audio podcast\n• Telethon MTProto + Hard Privacy Shield: channel audit, /briefing, Shadow Mirror, Chief of Staff open-loops radar\n• 3-Mentor Boardroom (/decide + 30-day check-ins), Thought Hunter (/fikr), reminders/VIP & 24/7 Server Auto-Heal Watchdog.",
     noor_agent: "🧠 NOOR — macOS Desktop AI Agent:\n• Electron + Python + Swift C-FFI\n• Local voice-wake ('Noor'), biometric Speaker ID, Accessibility automation & Vision OCR memory.",
     tarjimon_bot: "🌐 NOOR AI TRANSLATOR BOT:\n• Context-aware, high-speed neural translator on Telegram.",
     intj: "♟️ INTJ-T (Turbulent Architect):\n• Zero personal noise, zero fluff\n• Pure logic, system design, and shipped products.",
