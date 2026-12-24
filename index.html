@@ -136,6 +136,15 @@
               <span class="tag-val" data-i18n="val_method">Logic • Systems • Shipped Builds</span>
             </div>
           </div>
+
+          <!-- Instant-access project chips right on load -->
+          <div class="hero-quick-projects" aria-label="Projects quick access">
+            <button type="button" class="hq-pill hq-flagship" data-open-project="0">🏛️ ArchiCheck</button>
+            <button type="button" class="hq-pill" data-open-project="1">⌨️ UzKlaviatura</button>
+            <button type="button" class="hq-pill" data-open-project="2">⚡ Noor 24/7 AI</button>
+            <button type="button" class="hq-pill" data-open-project="3">🧠 Noor Desktop</button>
+            <button type="button" class="hq-pill hq-accent" data-open-project="4">🌐 @TarjimonAiBot</button>
+          </div>
         </div>
 
       </div>
@@ -429,6 +438,23 @@
       </div>
     </div>
   </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div id="project-modal" class="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="project-modal-backdrop" data-close-modal></div>
+    <div class="project-modal-dialog" role="document">
+      <button type="button" class="project-modal-close" data-close-modal aria-label="Close">✕</button>
+      <div id="pm-tag" class="pm-tag"></div>
+      <div class="pm-header">
+        <div id="pm-icon" class="pm-icon"></div>
+        <div id="pm-badges" class="p-badges"></div>
+      </div>
+      <h2 id="pm-title" class="pm-title"></h2>
+      <p id="pm-desc" class="pm-desc"></p>
+      <div id="pm-chips" class="p-tech-chips"></div>
+      <div id="pm-links" class="p-links-row pm-links"></div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

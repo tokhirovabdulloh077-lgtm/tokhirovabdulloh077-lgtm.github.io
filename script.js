@@ -400,3 +400,84 @@ document.addEventListener('DOMContentLoaded', () => {
   const yearEl = document.getElementById('footer-year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 });
+
+/* ==========================================================================
+   INTERACTIVE PROJECT MODAL & INSTANT HERO PILLS
+   ========================================================================== */
+document.addEventListener('DOMContentLoaded', () => {
+  const modal = document.getElementById('project-modal');
+  const cards = Array.from(document.querySelectorAll('.cyber-project-card'));
+  if (!modal || !cards.length) return;
+
+  const pmTag = document.getElementById('pm-tag');
+  const pmIcon = document.getElementById('pm-icon');
+  const pmBadges = document.getElementById('pm-badges');
+  const pmTitle = document.getElementById('pm-title');
+  const pmDesc = document.getElementById('pm-desc');
+  const pmChips = document.getElementById('pm-chips');
+  const pmLinks = document.getElementById('pm-links');
+
+  const openModal = (index) => {
+    const card = cards[index];
+    if (!card) return;
+    pmTag.textContent = card.querySelector('.project-card-tag')?.textContent || '';
+    pmIcon.textContent = card.querySelector('.p-icon')?.textContent || '';
+    pmBadges.innerHTML = card.querySelector('.p-badges')?.innerHTML || '';
+    pmTitle.textContent = card.querySelector('.p-title')?.textContent || '';
+    pmDesc.textContent = card.querySelector('.p-desc')?.textContent?.trim() || '';
+    pmChips.innerHTML = card.querySelector('.p-tech-chips')?.innerHTML || '';
+    pmLinks.innerHTML = card.querySelector('.p-links-row')?.innerHTML || '';
+
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    playCyberBlip(720, 'sine', 0.03);
+  };
+
+  const closeModal = () => {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  };
+
+  cards.forEach((card, idx) => {
+    if (!card.querySelector('.p-card-open-hint')) {
+      const hint = document.createElement('div');
+      hint.className = 'p-card-open-hint';
+      hint.textContent = currentLang === 'en' ? 'Open details ➔' : 'Batafsil ko\'rish ➔';
+      card.appendChild(hint);
+    }
+
+    card.setAttribute('role', 'button');
+    card.setAttribute('tabindex', '0');
+
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
+      openModal(idx);
+    });
+
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openModal(idx);
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-open-project]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = parseInt(btn.getAttribute('data-open-project'), 10);
+      openModal(idx);
+    });
+  });
+
+  modal.querySelectorAll('[data-close-modal]').forEach((el) => {
+    el.addEventListener('click', closeModal);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+      closeModal();
+    }
+  });
+});
