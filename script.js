@@ -481,3 +481,37 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+/* ==========================================================================
+   DARK / LIGHT THEME TOGGLE (Persisted)
+   ========================================================================== */
+document.addEventListener('DOMContentLoaded', () => {
+  const html = document.documentElement;
+  const themeBtn = document.getElementById('theme-btn');
+  const themeIcon = document.getElementById('theme-icon');
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+  const applyTheme = (mode) => {
+    if (mode === 'light') {
+      html.classList.remove('dark');
+      if (themeIcon) themeIcon.textContent = '🌙';
+      if (metaTheme) metaTheme.setAttribute('content', '#f5f5f7');
+    } else {
+      html.classList.add('dark');
+      if (themeIcon) themeIcon.textContent = '☀️';
+      if (metaTheme) metaTheme.setAttribute('content', '#08090c');
+    }
+    localStorage.setItem('intj_theme', mode);
+  };
+
+  const saved = localStorage.getItem('intj_theme');
+  applyTheme(saved === 'light' ? 'light' : 'dark');
+
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const next = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(next);
+      playCyberBlip(next === 'light' ? 920 : 540, 'sine', 0.03);
+    });
+  }
+});
