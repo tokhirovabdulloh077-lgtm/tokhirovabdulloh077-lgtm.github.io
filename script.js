@@ -505,7 +505,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const saved = localStorage.getItem('intj_theme');
-  applyTheme(saved === 'light' ? 'light' : 'dark');
+  applyTheme(saved === 'dark' ? 'dark' : 'light');
 
   if (themeBtn) {
     themeBtn.addEventListener('click', () => {
